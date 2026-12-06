@@ -1,0 +1,7 @@
+# Notes privées et réglages locaux : jamais dans le dépôt public
+CLAUDE.md
+.claude/
+# Sauvegardes de l'appli, au cas où
+*.json
+!manifest.webmanifest
+*.ics
